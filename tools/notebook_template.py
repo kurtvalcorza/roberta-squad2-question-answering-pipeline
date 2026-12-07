@@ -146,7 +146,7 @@ TEMPLATE = {
         "where a reader that does nothing, or only counts shared words, sits. Nothing here is a quality claim about your "
         "domain: it is one seeded split of one corpus.\n\n"
         "**Snapshot note:** the pinned revision ships **no `tokenizer.json`** (a 7-file manifest), so `AutoTokenizer` "
-        "builds `RobertaTokenizerFast` from `vocab.json` and `merges.txt`; the weights are `model.safetensors` — no pickle "
+        "builds `RobertaTokenizer` from `vocab.json` and `merges.txt`; the weights are `model.safetensors` — no pickle "
         "is opened anywhere in this notebook. Section 3 stages and digest-verifies those seven files before the tokenizer "
         "or the model is constructed."
     ),

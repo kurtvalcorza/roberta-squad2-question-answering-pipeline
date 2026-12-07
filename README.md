@@ -50,7 +50,7 @@ weights/roberta-base-squad2/
   README.md  dimer-base-manifest.json  (no tokenizer.json at this revision)
 ```
 
-`from_pretrained()` calls `stage_missing_files()` (fetches absent manifest entries at the pinned revision, only with `allow_download=True`) then `verify_snapshot()` (size + SHA-256 of every entry), and loads `RobertaForQuestionAnswering` + `AutoTokenizer` (a `RobertaTokenizerFast` built from `vocab.json`/`merges.txt`) with `local_files_only=True` and `trust_remote_code=False`. Without a manifest it raises unless `allow_download=True`. See `docs/WEIGHTS.md`.
+`from_pretrained()` calls `stage_missing_files()` (fetches absent manifest entries at the pinned revision, only with `allow_download=True`) then `verify_snapshot()` (size + SHA-256 of every entry), and loads `RobertaForQuestionAnswering` + `AutoTokenizer` (a `RobertaTokenizer` built from `vocab.json`/`merges.txt`) with `local_files_only=True` and `trust_remote_code=False`. Without a manifest it raises unless `allow_download=True`. See `docs/WEIGHTS.md`.
 
 ## Tests
 

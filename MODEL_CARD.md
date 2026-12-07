@@ -108,7 +108,7 @@ The pipeline must not be used for surveillance, profiling or social scoring — 
 - `model.safetensors` SHA-256: `ac5db66fdcfecb400345d09787b71009d60805ef9883451071669cf951b5e2c7` (496254442 bytes)
 - `config.json` SHA-256: `64fa58495a722d57609c22f199824bfe98c19be068136a70c268214a08cb8060` (571 bytes)
 - `vocab.json` SHA-256: `06b4d46c8e752d410213d9548eb27a54db70fda0319b6271fb8d59dead5e1cab` (898822 bytes); `merges.txt` SHA-256: `1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5` (456318 bytes)
-- Weight format: SafeTensors; loader `RobertaForQuestionAnswering.from_pretrained(<verified dir>, dtype=torch.float32, local_files_only=True, trust_remote_code=False)` with `AutoTokenizer` from the same directory (a `RobertaTokenizerFast` built from `vocab.json` + `merges.txt`)
+- Weight format: SafeTensors; loader `RobertaForQuestionAnswering.from_pretrained(<verified dir>, dtype=torch.float32, local_files_only=True, trust_remote_code=False)` with `AutoTokenizer` from the same directory (a `RobertaTokenizer` built from `vocab.json` + `merges.txt`)
 - Licence and attribution: CC-BY-4.0; created and published by deepset (Branden Chan, Timo Möller, Malte Pietsch, Tanay Soni) at https://huggingface.co/deepset/roberta-base-squad2; redistributed unmodified; licence text https://creativecommons.org/licenses/by/4.0/
 
 ## Input/output contract

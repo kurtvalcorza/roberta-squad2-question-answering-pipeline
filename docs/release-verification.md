@@ -91,7 +91,7 @@ Before changing the registry status from `Candidate` to `Release-grade`:
      allow_download=True)` reporting `['model.safetensors']` (and any other absent entry) fetched from
      `deepset/roberta-base-squad2` at the immutable revision, and `verify_snapshot` returning its dict (7 files);
      `from_pretrained(weights_dir=WEIGHTS_DIR)` loading from the verified directory with `source` `local-snapshot`
-     and no tokenizer warning (the snapshot has no `tokenizer.json`; `RobertaTokenizerFast` is built from
+     and no tokenizer warning (the snapshot has no `tokenizer.json`; `RobertaTokenizer` is built from
      `vocab.json`/`merges.txt`);
    - Section 4: `fetch_corpus` fetching the pinned 9,018,914-byte zip (SHA-256 `f4f3c232…`) from
      `adversarialqa.github.io` into `weights/adversarialqa/`, 10,000 + 1,000 raw questions read, and the seeded
